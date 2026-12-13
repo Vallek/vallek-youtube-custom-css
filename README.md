@@ -10,6 +10,7 @@
 * don't hide cursor unless fullscreen
 * history popup
 * fold description
+* old title font
 
 ### on search results page
 * shorts
